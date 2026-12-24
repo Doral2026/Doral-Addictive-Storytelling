@@ -1,5 +1,5 @@
 ---
-name: Doral-Addictive-Storytelling
+name: doral-addictive-storytelling
 description: 基于北美短视频操盘手 Tuan Le（40 亿播放）的《成瘾叙事法》（Addictive Storytelling）五步心理学框架，专用于短视频口播稿与文稿的体检诊断、原地标记改稿、写前策划与爆款借壳复刻。完全开源，内置零依赖 Python 体检脚本与三份实战弹药库，按 Stop（停下）→ Stay（留住）→ Feel（共情）→ Finish（看完）→ Send（转发）五关精准定位观众划走节点。
 license: MIT
 author: Doral (多乐)
