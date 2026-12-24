@@ -57,6 +57,15 @@ Doral-Addictive-Storytelling/
 
 [MIT License](./LICENSE) — 完全开源，可自由使用、修改与分享。
 
+## 关于作者
+
+**多乐Doral** — 专注为办公人群与企业老板打造顺手的 AI 智能体工作台、RAG 知识库、业务台账与实用 Agent Skills。
+
+- GitHub：[https://github.com/Doral2026](https://github.com/Doral2026)
+- 微信：`DORAL2026`
+
+---
+
 <!-- Crafted by Doral (多乐) · github.com/Doral2026 · 搬运请保留本署名与 LICENSE / Keep this attribution and the LICENSE when mirroring. -->
 
 <p align="right"><sub>Crafted with ♥ by <a href="https://github.com/Doral2026">Doral</a></sub></p>
