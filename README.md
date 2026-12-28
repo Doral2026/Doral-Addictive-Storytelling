@@ -2,6 +2,8 @@
 
 # Doral-Addictive-Storytelling（成瘾叙事法）
 
+**Audit & rewrite short-video scripts with five-step addictive storytelling (Stop → Stay → Feel → Finish → Send).**
+
 基于北美短视频操盘手 **Tuan Le**（40 亿+ 播放）公开分享的《成瘾叙事法》（Addictive Storytelling）五步心理学模型打造的**拿来就能用短视频口播体检与改稿 Skill**。
 
 零依赖、开箱即用。核心理念：决定一条视频能不能爆的不是设备有多贵，而是你有没有带观众依次走完 **Stop（停下）→ Stay（留住）→ Feel（共情）→ Finish（看完）→ Send（转发）** 五个心理关卡——本 Skill 就是帮你精准定位并修复观众划走的那个节点。
