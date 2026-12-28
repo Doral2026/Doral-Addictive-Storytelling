@@ -2,7 +2,7 @@
 
 # Doral-Addictive-Storytelling（成瘾叙事法）
 
-基于北美短视频操盘手 **Tuan Le**（40 亿+ 播放）公开分享的《成瘾叙事法》（Addictive Storytelling）五步心理学模型打造的**完全开源短视频口播体检与改稿 Skill**。
+基于北美短视频操盘手 **Tuan Le**（40 亿+ 播放）公开分享的《成瘾叙事法》（Addictive Storytelling）五步心理学模型打造的**拿来就能用短视频口播体检与改稿 Skill**。
 
 零依赖、开箱即用。核心理念：决定一条视频能不能爆的不是设备有多贵，而是你有没有带观众依次走完 **Stop（停下）→ Stay（留住）→ Feel（共情）→ Finish（看完）→ Send（转发）** 五个心理关卡——本 Skill 就是帮你精准定位并修复观众划走的那个节点。
 
@@ -55,7 +55,24 @@ Doral-Addictive-Storytelling/
 
 ## License
 
-[MIT License](./LICENSE) — 完全开源，可自由使用、修改与分享。
+[MIT License](./LICENSE) — 拿来就能用，可自由使用、修改与分享。
+
+## 🧰 更多顺手工具（Doral 出品）
+## 🧰 More handy tools (by Doral)
+
+| Repo | What it does |
+|---|---|
+| [Doral-pdf-to-pptx](https://github.com/Doral2026/Doral-pdf-to-pptx) | Turn NotebookLM-style AI slide PDFs into fully editable PPTX |
+| [Doral-slides](https://github.com/Doral2026/Doral-slides) | One prompt → fully editable .pptx deck (python-pptx) |
+| [Doral-plain-voice](https://github.com/Doral2026/Doral-plain-voice) | Strip AI tone, rewrite like a human (Chinese & English) |
+| [Doral-art-poster](https://github.com/Doral2026/Doral-art-poster) | 22 tested art-poster prompt styles, auto-routed |
+| [cailun-skill](https://github.com/Doral2026/cailun-skill) | Distill course videos into searchable notes & docs |
+| [paoding-skill](https://github.com/Doral2026/paoding-skill) | Distill messy folders & docs into SOP skills |
+| [Doral-Addictive-Storytelling](https://github.com/Doral2026/Doral-Addictive-Storytelling) | Audit & rewrite short-video scripts |
+| [Doral-ai-daily-gzh](https://github.com/Doral2026/Doral-ai-daily-gzh) | AI news → WeChat article, automated pipeline |
+| [Doral-colab-model-suite](https://github.com/Doral2026/Doral-colab-model-suite) | WAV2LIP & IndexTTS suites on Google Colab |
+
+> 全套索引见 [doral.asia](https://doral.asia) · 官网首页 [github.com/Doral2026](https://github.com/Doral2026)
 
 ## 关于作者
 
